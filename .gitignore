@@ -1,0 +1,21 @@
+# Raw and extracted data (several GB) - download separately
+data/
+*.tar
+*.parquet
+
+# Word documents and Office lock files
+*.docx
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
