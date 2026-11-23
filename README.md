@@ -19,6 +19,8 @@ Each part has its own top-level folder:
 
 ```
 thermal/     thermal model, Ψ, reference plant
+pv/          Xun's solar scenarios and held-out evaluation
+integration/ Xun's battery model and thermal/electrical scenario adapter
 cvae/        IT-power forecaster
 smpc/        stochastic MPC
 data_prep/   NLR data loading and cleaning

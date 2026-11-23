@@ -1,5 +1,3 @@
-# thermal
+# Thermal model
 
-Thermal model (two-zone RC), Ψ and the reference plant. Owner: Xun.
-
-How to run: to be added.
+Xun's two-zone RC model, reference plant and warming-response matrix. The fitting, validation and calibration experiments are in [scripts](scripts/).
