@@ -1,0 +1,52 @@
+{
+  "data_mode": "measured",
+  "measured_or_simulated": "processed CPU/GPU measurements",
+  "include_known_regime": false,
+  "settings": {
+    "seed": 42,
+    "interval_s": 10,
+    "history_steps": 6,
+    "horizon_steps": 6,
+    "stride": 1,
+    "power_scale_kw": 3.52,
+    "hidden_dim": 64,
+    "latent_dim": 4,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "max_epochs": 150,
+    "kl_warmup_epochs": 20,
+    "patience": 25,
+    "scenarios": 256,
+    "evaluation_max_windows": 1000,
+    "device": "cpu"
+  },
+  "power_mean_kw": 2.671499729156494,
+  "power_std_kw": 0.2475655972957611,
+  "log_rate_mean": 3.671866030741069,
+  "log_rate_std": 0.9617062285354607,
+  "categories": [
+    "likaixin/InstructCoder",
+    "mgoin/mlperf-inference-llama2-data"
+  ],
+  "context_dimension": 6,
+  "best_epoch": 149,
+  "best_validation_loss": -19.472424485948352,
+  "training_seconds": 2.8901326670020353,
+  "data_root": "/Users/jinsungkim/Desktop/Cornell/06_CourseWork.Term/05_2026Fall/CS 6786/04_final project/dataset/NLR GenAI Workload Power Dataset",
+  "test_windows_evaluated": 180,
+  "test_windows_total": 180,
+  "scenario_axes": [
+    "forecast_origin",
+    "scenario",
+    "future_interval"
+  ],
+  "power_unit": "kW",
+  "calibration_split_used_for_fitting": false,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0",
+    "torch": "2.14.1",
+    "matplotlib": "3.11.2"
+  }
+}
