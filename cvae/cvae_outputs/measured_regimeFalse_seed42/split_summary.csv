@@ -1,0 +1,5 @@
+split,series,windows,context_dimension,horizon
+train,120,720,6,6
+validation,30,180,6,6
+calibration,20,120,6,6
+test,30,180,6,6
